@@ -42,7 +42,7 @@ The install and migration hooks provision Employee fields and select-only permis
 
 ## Demo walkthrough
 
-Search Desk for **Care Module**. The seed creates five fictional children, four therapists, four therapies, three rooms and 57 sessions. It covers the seven days ending on the seed date and the next seven days. Use the date returned by the seed as the starting date for the historical week. All dates and times use the site timezone.
+In ERPNext, open **The Circle** in the workspace bar or the Desktop Icons grid. It opens **Care Module** at `/desk/care-module`. The first row links to Files, Therapy Schedule, Weekly Calendar and Daily Performance. Files opens the standard Frappe file list with your existing permissions. The Reports section lists all five reports. The seed creates five fictional children, four therapists, four therapies, three rooms and 57 sessions. It covers the seven days ending on the seed date and the next seven days. Use the date returned by the seed as the starting date for the historical week. All dates and times use the site timezone.
 
 - **Child Profile** stores guardian information and care assignments. Open the roster or history from its buttons. Progress history shows the latest ten permitted notes. The full list is linked.
 - **Employee** holds specialization, service branch, days, working times, one optional break and a daily cap. The demo uses all seven days. The Employee buttons link to assignments, roster, schedule and performance.

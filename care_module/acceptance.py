@@ -35,7 +35,35 @@ def run():
         frappe.db.rollback(save_point="care_acceptance")
 
 
+def check_navigation():
+    """Verify the actual Desk payload for the seeded demo administrator."""
+    from frappe.boot import get_module_sidebars
+    from frappe.desk.desktop import get_desktop_page
+    from frappe.desk.doctype.dock.dock import resolve_dock
+    from frappe.desk.doctype.sidebar.sidebar import get_module_landing_route
+
+    pins = [item for item in resolve_dock().get("erpnext", []) if item["title"] == "The Circle"]
+    ensure(len(pins) == 1 and pins[0]["link_type"] == "Workspace"
+           and pins[0]["link_to"] == "Care Module", "The Circle workspace pin")
+    sidebar = get_module_sidebars()["Care Module"]["items"]
+    ensure(get_module_landing_route(sidebar) == "/desk/care-module", "Workspace route")
+    page = get_desktop_page(frappe.as_json({"name": "Care Module", "public": 1}))
+    shortcuts = page["shortcuts"]["items"]
+    ensure([item["link_to"] for item in shortcuts] == [
+        "File", "Therapy Schedule", "care-master-weekly-calendar", "Therapist Daily Performance"
+    ], "Workspace shortcuts")
+    ensure(shortcuts[-1].get("is_query_report"), "Daily performance report route")
+    reports = [item["link_to"] for item in sidebar if item.get("link_type") == "Report"]
+    ensure(len(reports) == 5, "Sidebar reports")
+    for item in shortcuts:
+        ensure(frappe.db.exists(item["type"], item["link_to"]), item["label"])
+    for name in reports:
+        ensure(frappe.db.exists("Report", name), name)
+    return {"workspace": pins[0]["title"], "shortcuts": len(shortcuts), "reports": len(reports)}
+
+
 def check_demo():
+    check_navigation()
     count=frappe.db.count
     ensure([count(dt) for dt in ["Child Profile","Therapy Room","Therapy Type","Therapy Schedule"]]==[5,3,4,57],
            "Run on a freshly seeded demo.")

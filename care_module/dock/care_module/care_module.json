@@ -1,0 +1,22 @@
+{
+ "app": "care_module",
+ "creation": "2026-12-26 16:00:00.000000",
+ "modified": "2026-12-26 16:00:00.000000",
+ "modified_by": "Administrator",
+ "owner": "Administrator",
+ "standard": 1,
+ "doctype": "Dock",
+ "name": "care_module",
+ "mount_on": "erpnext",
+ "user": "",
+ "items": [
+  {
+   "link_type": "Workspace",
+   "link_to": "Care Module",
+   "title": "The Circle",
+   "icon": "heart",
+   "added": 0,
+   "hidden": 0
+  }
+ ]
+}

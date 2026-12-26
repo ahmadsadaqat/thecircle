@@ -4,7 +4,7 @@
  "name": "Care Module",
  "module": "Care Module",
  "creation": "2026-12-26 00:00:00",
- "modified": "2026-12-26 10:00:00",
+ "modified": "2026-12-26 16:00:00.000000",
  "owner": "Administrator",
  "modified_by": "Administrator",
  "label": "Care Module",
@@ -12,7 +12,7 @@
  "icon": "heart",
  "public": 1,
  "app": "care_module",
- "content": "[{\"id\": \"carecard00\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Care - Active children\", \"col\": 3}}, {\"id\": \"carecard01\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Care - Active therapists\", \"col\": 3}}, {\"id\": \"carecard02\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Care - Scheduled today\", \"col\": 3}}, {\"id\": \"carecard03\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Care - Completed today\", \"col\": 3}}, {\"id\": \"carecard04\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Care - Child absences today\", \"col\": 4}}, {\"id\": \"carecard05\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Care - Pending makeups\", \"col\": 4}}, {\"id\": \"carecard06\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Care - Available rooms\", \"col\": 4}}, {\"id\": \"caregroup7\", \"type\": \"card\", \"data\": {\"card_name\": \"Masters\", \"col\": 6}}, {\"id\": \"caregroup8\", \"type\": \"card\", \"data\": {\"card_name\": \"Operations\", \"col\": 6}}, {\"id\": \"caregroup9\", \"type\": \"card\", \"data\": {\"card_name\": \"Roster Views\", \"col\": 6}}, {\"id\": \"caregroup10\", \"type\": \"card\", \"data\": {\"card_name\": \"Reports\", \"col\": 6}}]",
+ "content": "[{\"id\": \"circleNav0\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Files\", \"col\": 3}}, {\"id\": \"circleNav1\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Therapy Schedule\", \"col\": 3}}, {\"id\": \"circleNav2\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Weekly Calendar\", \"col\": 3}}, {\"id\": \"circleNav3\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Daily Performance\", \"col\": 3}}, {\"id\": \"carecard00\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Care - Active children\", \"col\": 3}}, {\"id\": \"carecard01\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Care - Active therapists\", \"col\": 3}}, {\"id\": \"carecard02\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Care - Scheduled today\", \"col\": 3}}, {\"id\": \"carecard03\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Care - Completed today\", \"col\": 3}}, {\"id\": \"carecard04\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Care - Child absences today\", \"col\": 4}}, {\"id\": \"carecard05\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Care - Pending makeups\", \"col\": 4}}, {\"id\": \"carecard06\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Care - Available rooms\", \"col\": 4}}, {\"id\": \"caregroup7\", \"type\": \"card\", \"data\": {\"card_name\": \"Masters\", \"col\": 6}}, {\"id\": \"caregroup8\", \"type\": \"card\", \"data\": {\"card_name\": \"Operations\", \"col\": 6}}, {\"id\": \"caregroup9\", \"type\": \"card\", \"data\": {\"card_name\": \"Roster Views\", \"col\": 6}}, {\"id\": \"caregroup10\", \"type\": \"card\", \"data\": {\"card_name\": \"Reports\", \"col\": 6}}]",
  "links": [
   {
    "type": "Card Break",
@@ -196,6 +196,31 @@
   },
   {
    "role": "Care Accounts"
+  }
+ ],
+ "shortcuts": [
+  {
+   "type": "DocType",
+   "label": "Files",
+   "link_to": "File",
+   "doc_view": "List"
+  },
+  {
+   "type": "DocType",
+   "label": "Therapy Schedule",
+   "link_to": "Therapy Schedule",
+   "doc_view": "List"
+  },
+  {
+   "type": "Page",
+   "label": "Weekly Calendar",
+   "link_to": "care-master-weekly-calendar"
+  },
+  {
+   "type": "Report",
+   "label": "Daily Performance",
+   "link_to": "Therapist Daily Performance",
+   "report_ref_doctype": "Therapy Schedule"
   }
  ]
 }

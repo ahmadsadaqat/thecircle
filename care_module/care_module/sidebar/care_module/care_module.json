@@ -3,7 +3,7 @@
  "name": "Care Module",
  "module": "Care Module",
  "creation": "2026-12-26 00:00:00",
- "modified": "2026-12-26 10:00:00",
+ "modified": "2026-12-26 16:00:00.000000",
  "owner": "Administrator",
  "modified_by": "Administrator",
  "app": "care_module",
@@ -13,10 +13,17 @@
  "items": [
   {
    "type": "Link",
-   "label": "Home",
+   "label": "The Circle",
    "link_type": "Workspace",
    "link_to": "Care Module",
    "icon": "house"
+  },
+  {
+   "type": "Link",
+   "link_type": "DocType",
+   "link_to": "File",
+   "label": "Files",
+   "icon": "folder"
   },
   {
    "type": "Link",
