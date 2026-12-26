@@ -1,0 +1,23 @@
+{
+ "doctype": "Page",
+ "name": "care-therapist-roster",
+ "module": "Care Module",
+ "creation": "2026-12-26 00:00:00",
+ "modified": "2026-12-26 10:00:00",
+ "owner": "Administrator",
+ "modified_by": "Administrator",
+ "page_name": "care-therapist-roster",
+ "title": "Therapist Roster",
+ "standard": "Yes",
+ "roles": [
+  {
+   "role": "Care Manager"
+  },
+  {
+   "role": "Care Coordinator"
+  },
+  {
+   "role": "Therapist"
+  }
+ ]
+}

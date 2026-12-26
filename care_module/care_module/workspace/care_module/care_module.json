@@ -1,0 +1,201 @@
+{
+ "doctype": "Workspace",
+ "standard": 1,
+ "name": "Care Module",
+ "module": "Care Module",
+ "creation": "2026-12-26 00:00:00",
+ "modified": "2026-12-26 10:00:00",
+ "owner": "Administrator",
+ "modified_by": "Administrator",
+ "label": "Care Module",
+ "title": "Care Module",
+ "icon": "heart",
+ "public": 1,
+ "app": "care_module",
+ "content": "[{\"id\": \"carecard00\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Care - Active children\", \"col\": 3}}, {\"id\": \"carecard01\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Care - Active therapists\", \"col\": 3}}, {\"id\": \"carecard02\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Care - Scheduled today\", \"col\": 3}}, {\"id\": \"carecard03\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Care - Completed today\", \"col\": 3}}, {\"id\": \"carecard04\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Care - Child absences today\", \"col\": 4}}, {\"id\": \"carecard05\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Care - Pending makeups\", \"col\": 4}}, {\"id\": \"carecard06\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Care - Available rooms\", \"col\": 4}}, {\"id\": \"caregroup7\", \"type\": \"card\", \"data\": {\"card_name\": \"Masters\", \"col\": 6}}, {\"id\": \"caregroup8\", \"type\": \"card\", \"data\": {\"card_name\": \"Operations\", \"col\": 6}}, {\"id\": \"caregroup9\", \"type\": \"card\", \"data\": {\"card_name\": \"Roster Views\", \"col\": 6}}, {\"id\": \"caregroup10\", \"type\": \"card\", \"data\": {\"card_name\": \"Reports\", \"col\": 6}}]",
+ "links": [
+  {
+   "type": "Card Break",
+   "label": "Masters",
+   "link_count": 4
+  },
+  {
+   "type": "Link",
+   "label": "Child Profile",
+   "link_to": "Child Profile",
+   "link_type": "DocType",
+   "is_query_report": 0
+  },
+  {
+   "type": "Link",
+   "label": "Employees / Therapists",
+   "link_to": "Employee",
+   "link_type": "DocType",
+   "is_query_report": 0
+  },
+  {
+   "type": "Link",
+   "label": "Therapy Type",
+   "link_to": "Therapy Type",
+   "link_type": "DocType",
+   "is_query_report": 0
+  },
+  {
+   "type": "Link",
+   "label": "Therapy Room",
+   "link_to": "Therapy Room",
+   "link_type": "DocType",
+   "is_query_report": 0
+  },
+  {
+   "type": "Card Break",
+   "label": "Operations",
+   "link_count": 3
+  },
+  {
+   "type": "Link",
+   "label": "Therapy Schedule",
+   "link_to": "Therapy Schedule",
+   "link_type": "DocType",
+   "is_query_report": 0
+  },
+  {
+   "type": "Link",
+   "label": "Makeup Session",
+   "link_to": "Makeup Session",
+   "link_type": "DocType",
+   "is_query_report": 0
+  },
+  {
+   "type": "Link",
+   "label": "Session Progress Note",
+   "link_to": "Session Progress Note",
+   "link_type": "DocType",
+   "is_query_report": 0
+  },
+  {
+   "type": "Card Break",
+   "label": "Roster Views",
+   "link_count": 5
+  },
+  {
+   "type": "Link",
+   "label": "Master Weekly Calendar",
+   "link_to": "care-master-weekly-calendar",
+   "link_type": "Page",
+   "is_query_report": 0
+  },
+  {
+   "type": "Link",
+   "label": "Child Roster",
+   "link_to": "care-child-roster",
+   "link_type": "Page",
+   "is_query_report": 0
+  },
+  {
+   "type": "Link",
+   "label": "Therapist Roster",
+   "link_to": "care-therapist-roster",
+   "link_type": "Page",
+   "is_query_report": 0
+  },
+  {
+   "type": "Link",
+   "label": "Room Roster",
+   "link_to": "care-room-roster",
+   "link_type": "Page",
+   "is_query_report": 0
+  },
+  {
+   "type": "Link",
+   "label": "Makeup Roster",
+   "link_to": "care-makeup-roster",
+   "link_type": "Page",
+   "is_query_report": 0
+  },
+  {
+   "type": "Card Break",
+   "label": "Reports",
+   "link_count": 5
+  },
+  {
+   "type": "Link",
+   "label": "Therapist Daily Performance",
+   "link_to": "Therapist Daily Performance",
+   "link_type": "Report",
+   "is_query_report": 1
+  },
+  {
+   "type": "Link",
+   "label": "Child Attendance History",
+   "link_to": "Child Attendance History",
+   "link_type": "Report",
+   "is_query_report": 1
+  },
+  {
+   "type": "Link",
+   "label": "Therapist Utilization",
+   "link_to": "Therapist Utilization",
+   "link_type": "Report",
+   "is_query_report": 1
+  },
+  {
+   "type": "Link",
+   "label": "Room Utilization",
+   "link_to": "Room Utilization",
+   "link_type": "Report",
+   "is_query_report": 1
+  },
+  {
+   "type": "Link",
+   "label": "Outstanding Makeup Sessions",
+   "link_to": "Outstanding Makeup Sessions",
+   "link_type": "Report",
+   "is_query_report": 1
+  }
+ ],
+ "number_cards": [
+  {
+   "label": "Care - Active children",
+   "number_card_name": "Care - Active children"
+  },
+  {
+   "label": "Care - Active therapists",
+   "number_card_name": "Care - Active therapists"
+  },
+  {
+   "label": "Care - Scheduled today",
+   "number_card_name": "Care - Scheduled today"
+  },
+  {
+   "label": "Care - Completed today",
+   "number_card_name": "Care - Completed today"
+  },
+  {
+   "label": "Care - Child absences today",
+   "number_card_name": "Care - Child absences today"
+  },
+  {
+   "label": "Care - Pending makeups",
+   "number_card_name": "Care - Pending makeups"
+  },
+  {
+   "label": "Care - Available rooms",
+   "number_card_name": "Care - Available rooms"
+  }
+ ],
+ "roles": [
+  {
+   "role": "Care Manager"
+  },
+  {
+   "role": "Care Coordinator"
+  },
+  {
+   "role": "Therapist"
+  },
+  {
+   "role": "Care Accounts"
+  }
+ ]
+}

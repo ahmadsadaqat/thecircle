@@ -1,0 +1,18 @@
+{
+ "doctype": "Number Card",
+ "name": "Care - Completed today",
+ "module": "Care Module",
+ "creation": "2026-12-26 00:00:00",
+ "modified": "2026-12-26 10:00:00",
+ "owner": "Administrator",
+ "modified_by": "Administrator",
+ "label": "Care - Completed today",
+ "type": "Custom",
+ "document_type": "Therapy Schedule",
+ "method": "care_module.api.card_3",
+ "is_public": 1,
+ "is_standard": 1,
+ "show_percentage_stats": 0,
+ "filters_json": "[]",
+ "filters_config": "[]"
+}

@@ -1,0 +1,30 @@
+[
+ {
+  "doctype": "Role",
+  "name": "Care Manager",
+  "role_name": "Care Manager",
+  "desk_access": 1,
+  "is_custom": 0
+ },
+ {
+  "doctype": "Role",
+  "name": "Care Coordinator",
+  "role_name": "Care Coordinator",
+  "desk_access": 1,
+  "is_custom": 0
+ },
+ {
+  "doctype": "Role",
+  "name": "Therapist",
+  "role_name": "Therapist",
+  "desk_access": 1,
+  "is_custom": 0
+ },
+ {
+  "doctype": "Role",
+  "name": "Care Accounts",
+  "role_name": "Care Accounts",
+  "desk_access": 1,
+  "is_custom": 0
+ }
+]

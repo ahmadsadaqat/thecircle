@@ -1,0 +1,124 @@
+{
+ "doctype": "Sidebar",
+ "name": "Care Module",
+ "module": "Care Module",
+ "creation": "2026-12-26 00:00:00",
+ "modified": "2026-12-26 10:00:00",
+ "owner": "Administrator",
+ "modified_by": "Administrator",
+ "app": "care_module",
+ "title": "Care Module",
+ "standard": 1,
+ "header_icon": "heart",
+ "items": [
+  {
+   "type": "Link",
+   "label": "Home",
+   "link_type": "Workspace",
+   "link_to": "Care Module",
+   "icon": "house"
+  },
+  {
+   "type": "Link",
+   "label": "Child Profile",
+   "link_to": "Child Profile",
+   "link_type": "DocType"
+  },
+  {
+   "type": "Link",
+   "label": "Employees / Therapists",
+   "link_to": "Employee",
+   "link_type": "DocType"
+  },
+  {
+   "type": "Link",
+   "label": "Therapy Type",
+   "link_to": "Therapy Type",
+   "link_type": "DocType"
+  },
+  {
+   "type": "Link",
+   "label": "Therapy Room",
+   "link_to": "Therapy Room",
+   "link_type": "DocType"
+  },
+  {
+   "type": "Link",
+   "label": "Therapy Schedule",
+   "link_to": "Therapy Schedule",
+   "link_type": "DocType"
+  },
+  {
+   "type": "Link",
+   "label": "Makeup Session",
+   "link_to": "Makeup Session",
+   "link_type": "DocType"
+  },
+  {
+   "type": "Link",
+   "label": "Session Progress Note",
+   "link_to": "Session Progress Note",
+   "link_type": "DocType"
+  },
+  {
+   "type": "Link",
+   "label": "Master Weekly Calendar",
+   "link_to": "care-master-weekly-calendar",
+   "link_type": "Page"
+  },
+  {
+   "type": "Link",
+   "label": "Child Roster",
+   "link_to": "care-child-roster",
+   "link_type": "Page"
+  },
+  {
+   "type": "Link",
+   "label": "Therapist Roster",
+   "link_to": "care-therapist-roster",
+   "link_type": "Page"
+  },
+  {
+   "type": "Link",
+   "label": "Room Roster",
+   "link_to": "care-room-roster",
+   "link_type": "Page"
+  },
+  {
+   "type": "Link",
+   "label": "Makeup Roster",
+   "link_to": "care-makeup-roster",
+   "link_type": "Page"
+  },
+  {
+   "type": "Link",
+   "label": "Therapist Daily Performance",
+   "link_to": "Therapist Daily Performance",
+   "link_type": "Report"
+  },
+  {
+   "type": "Link",
+   "label": "Child Attendance History",
+   "link_to": "Child Attendance History",
+   "link_type": "Report"
+  },
+  {
+   "type": "Link",
+   "label": "Therapist Utilization",
+   "link_to": "Therapist Utilization",
+   "link_type": "Report"
+  },
+  {
+   "type": "Link",
+   "label": "Room Utilization",
+   "link_to": "Room Utilization",
+   "link_type": "Report"
+  },
+  {
+   "type": "Link",
+   "label": "Outstanding Makeup Sessions",
+   "link_to": "Outstanding Makeup Sessions",
+   "link_type": "Report"
+  }
+ ]
+}

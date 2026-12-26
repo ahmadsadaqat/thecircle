@@ -1,0 +1,149 @@
+{
+ "doctype": "DocType",
+ "name": "Makeup Session",
+ "module": "Care Module",
+ "creation": "2026-12-26 00:00:00",
+ "modified": "2026-12-26 10:00:00",
+ "owner": "Administrator",
+ "modified_by": "Administrator",
+ "fields": [
+  {
+   "fieldname": "original_schedule",
+   "label": "Original schedule",
+   "fieldtype": "Link",
+   "reqd": 1,
+   "in_list_view": 1,
+   "options": "Therapy Schedule",
+   "search_index": 1
+  },
+  {
+   "fieldname": "child",
+   "label": "Child",
+   "fieldtype": "Link",
+   "reqd": 1,
+   "in_list_view": 1,
+   "options": "Child Profile",
+   "search_index": 1
+  },
+  {
+   "fieldname": "therapy_type",
+   "label": "Therapy type",
+   "fieldtype": "Link",
+   "read_only": 1,
+   "options": "Therapy Type"
+  },
+  {
+   "fieldname": "original_therapist",
+   "label": "Original therapist",
+   "fieldtype": "Link",
+   "read_only": 1,
+   "options": "Employee"
+  },
+  {
+   "fieldname": "reason",
+   "label": "Reason",
+   "fieldtype": "Small Text",
+   "reqd": 1
+  },
+  {
+   "fieldname": "approval_status",
+   "label": "Approval status",
+   "fieldtype": "Select",
+   "read_only": 1,
+   "options": "Pending\nApproved\nRejected",
+   "default": "Pending"
+  },
+  {
+   "fieldname": "status",
+   "label": "Status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "read_only": 1,
+   "options": "Pending\nApproved\nScheduled\nCompleted\nRejected\nExpired",
+   "default": "Pending",
+   "search_index": 1
+  },
+  {
+   "fieldname": "replacement",
+   "label": "Replacement",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "replacement_date",
+   "label": "Replacement date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "replacement_time",
+   "label": "Replacement time",
+   "fieldtype": "Time",
+   "read_only": 1
+  },
+  {
+   "fieldname": "replacement_therapist",
+   "label": "Replacement therapist",
+   "fieldtype": "Link",
+   "read_only": 1,
+   "options": "Employee"
+  },
+  {
+   "fieldname": "replacement_room",
+   "label": "Replacement room",
+   "fieldtype": "Link",
+   "read_only": 1,
+   "options": "Therapy Room"
+  },
+  {
+   "fieldname": "replacement_schedule",
+   "label": "Replacement schedule",
+   "fieldtype": "Link",
+   "read_only": 1,
+   "options": "Therapy Schedule"
+  }
+ ],
+ "field_order": [
+  "original_schedule",
+  "child",
+  "therapy_type",
+  "original_therapist",
+  "reason",
+  "approval_status",
+  "status",
+  "replacement",
+  "replacement_date",
+  "replacement_time",
+  "replacement_therapist",
+  "replacement_room",
+  "replacement_schedule"
+ ],
+ "permissions": [
+  {
+   "role": "Care Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "report": 1,
+   "print": 1,
+   "export": 1
+  },
+  {
+   "role": "Care Coordinator",
+   "read": 1,
+   "report": 1,
+   "print": 1,
+   "export": 1,
+   "write": 1,
+   "create": 1
+  }
+ ],
+ "engine": "InnoDB",
+ "actions": [],
+ "links": [],
+ "states": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "autoname": "format:MU-{YYYY}-{#####}",
+ "track_changes": 1
+}

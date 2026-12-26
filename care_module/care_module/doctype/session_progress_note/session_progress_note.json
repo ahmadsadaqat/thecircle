@@ -1,0 +1,132 @@
+{
+ "doctype": "DocType",
+ "name": "Session Progress Note",
+ "module": "Care Module",
+ "creation": "2026-12-26 00:00:00",
+ "modified": "2026-12-26 10:00:00",
+ "owner": "Administrator",
+ "modified_by": "Administrator",
+ "fields": [
+  {
+   "fieldname": "schedule",
+   "label": "Schedule",
+   "fieldtype": "Link",
+   "reqd": 1,
+   "in_list_view": 1,
+   "options": "Therapy Schedule",
+   "search_index": 1
+  },
+  {
+   "fieldname": "child",
+   "label": "Child",
+   "fieldtype": "Link",
+   "reqd": 1,
+   "in_list_view": 1,
+   "options": "Child Profile",
+   "search_index": 1
+  },
+  {
+   "fieldname": "therapist",
+   "label": "Therapist",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "read_only": 1,
+   "options": "Employee",
+   "search_index": 1
+  },
+  {
+   "fieldname": "therapy_type",
+   "label": "Therapy type",
+   "fieldtype": "Link",
+   "read_only": 1,
+   "options": "Therapy Type"
+  },
+  {
+   "fieldname": "session_date",
+   "label": "Session date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "session_details",
+   "label": "Session details",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "therapy_goals",
+   "label": "Therapy goals",
+   "fieldtype": "Small Text",
+   "reqd": 1
+  },
+  {
+   "fieldname": "activities",
+   "label": "Activities performed",
+   "fieldtype": "Small Text",
+   "reqd": 1
+  },
+  {
+   "fieldname": "observations",
+   "label": "Observations",
+   "fieldtype": "Small Text",
+   "reqd": 1
+  },
+  {
+   "fieldname": "progress_assessment",
+   "label": "Progress assessment",
+   "fieldtype": "Small Text",
+   "reqd": 1
+  },
+  {
+   "fieldname": "recommendations",
+   "label": "Recommendations",
+   "fieldtype": "Small Text"
+  },
+  {
+   "fieldname": "follow_up_notes",
+   "label": "Follow up notes",
+   "fieldtype": "Small Text"
+  }
+ ],
+ "field_order": [
+  "schedule",
+  "child",
+  "therapist",
+  "therapy_type",
+  "session_date",
+  "session_details",
+  "therapy_goals",
+  "activities",
+  "observations",
+  "progress_assessment",
+  "recommendations",
+  "follow_up_notes"
+ ],
+ "permissions": [
+  {
+   "role": "Care Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "report": 1,
+   "print": 1,
+   "export": 1
+  },
+  {
+   "role": "Therapist",
+   "read": 1,
+   "report": 1,
+   "write": 1,
+   "create": 1
+  }
+ ],
+ "engine": "InnoDB",
+ "actions": [],
+ "links": [],
+ "states": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "autoname": "format:PN-{YYYY}-{#####}",
+ "track_changes": 1
+}

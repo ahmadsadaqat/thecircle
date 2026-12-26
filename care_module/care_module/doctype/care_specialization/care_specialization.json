@@ -1,0 +1,31 @@
+{
+ "doctype": "DocType",
+ "name": "Care Specialization",
+ "module": "Care Module",
+ "creation": "2026-12-26 00:00:00",
+ "modified": "2026-12-26 10:00:00",
+ "owner": "Administrator",
+ "modified_by": "Administrator",
+ "fields": [
+  {
+   "fieldname": "therapy_type",
+   "label": "Therapy type",
+   "fieldtype": "Link",
+   "reqd": 1,
+   "in_list_view": 1,
+   "options": "Therapy Type"
+  }
+ ],
+ "field_order": [
+  "therapy_type"
+ ],
+ "permissions": [],
+ "engine": "InnoDB",
+ "actions": [],
+ "links": [],
+ "states": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "istable": 1,
+ "editable_grid": 1
+}

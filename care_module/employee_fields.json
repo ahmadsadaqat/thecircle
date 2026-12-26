@@ -1,0 +1,77 @@
+[
+ {
+  "fieldname": "care_details",
+  "label": "Care Module",
+  "fieldtype": "Section Break",
+  "insert_after": "branch",
+  "module": "Care Module"
+ },
+ {
+  "fieldname": "care_is_therapist",
+  "label": "Is Therapist",
+  "fieldtype": "Check",
+  "insert_after": "care_details",
+  "module": "Care Module"
+ },
+ {
+  "fieldname": "care_specializations",
+  "label": "Therapy specializations",
+  "fieldtype": "Table MultiSelect",
+  "options": "Care Specialization",
+  "insert_after": "care_is_therapist",
+  "module": "Care Module"
+ },
+ {
+  "fieldname": "care_branch",
+  "label": "Service branch",
+  "fieldtype": "Link",
+  "options": "Branch",
+  "insert_after": "care_specializations",
+  "module": "Care Module"
+ },
+ {
+  "fieldname": "care_days",
+  "label": "Working days (Mon,Tue,Wed,Thu,Fri,Sat,Sun)",
+  "fieldtype": "Data",
+  "default": "Mon,Tue,Wed,Thu,Fri,Sat",
+  "insert_after": "care_branch",
+  "module": "Care Module"
+ },
+ {
+  "fieldname": "care_from",
+  "label": "Available from",
+  "fieldtype": "Time",
+  "default": "09:00:00",
+  "insert_after": "care_days",
+  "module": "Care Module"
+ },
+ {
+  "fieldname": "care_to",
+  "label": "Available until",
+  "fieldtype": "Time",
+  "default": "17:00:00",
+  "insert_after": "care_from",
+  "module": "Care Module"
+ },
+ {
+  "fieldname": "care_break_start",
+  "label": "Break start",
+  "fieldtype": "Time",
+  "insert_after": "care_to",
+  "module": "Care Module"
+ },
+ {
+  "fieldname": "care_break_end",
+  "label": "Break end",
+  "fieldtype": "Time",
+  "insert_after": "care_break_start",
+  "module": "Care Module"
+ },
+ {
+  "fieldname": "care_max_sessions",
+  "label": "Maximum daily sessions",
+  "fieldtype": "Int",
+  "insert_after": "care_break_end",
+  "module": "Care Module"
+ }
+]

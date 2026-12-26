@@ -1,0 +1,40 @@
+{
+ "doctype": "DocType",
+ "name": "Care Assignment",
+ "module": "Care Module",
+ "creation": "2026-12-26 00:00:00",
+ "modified": "2026-12-26 10:00:00",
+ "owner": "Administrator",
+ "modified_by": "Administrator",
+ "fields": [
+  {
+   "fieldname": "therapy_type",
+   "label": "Therapy type",
+   "fieldtype": "Link",
+   "reqd": 1,
+   "in_list_view": 1,
+   "options": "Therapy Type"
+  },
+  {
+   "fieldname": "therapist",
+   "label": "Therapist",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "options": "Employee",
+   "search_index": 1
+  }
+ ],
+ "field_order": [
+  "therapy_type",
+  "therapist"
+ ],
+ "permissions": [],
+ "engine": "InnoDB",
+ "actions": [],
+ "links": [],
+ "states": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "istable": 1,
+ "editable_grid": 1
+}
